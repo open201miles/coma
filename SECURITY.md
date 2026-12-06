@@ -49,7 +49,7 @@ COMA (`coma`) starts agent command-line tools as subprocesses and coordinates wo
 If you discover a security vulnerability or execution hazard within COMA:
 
 1. **Do not open a public issue.**
-2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/ellmos-ai/coma/security/advisories](https://github.com/ellmos-ai/coma/security/advisories).
+2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/open201miles/coma/security/advisories](https://github.com/open201miles/coma/security/advisories).
 3. If GitHub Advisories is unavailable, contact the security team directly:
    - Primary Security Contact: security@ellmos.ai
    - Umbrella Security: security@open-bricks.org

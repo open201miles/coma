@@ -1,6 +1,6 @@
 # COMA — Command & Communication for Autonomous Agents
 
-> Machine-readable specification and RAG context index for ellmos-ai/coma.
+> Machine-readable specification and RAG context index for open201miles/coma.
 > Updated: 2026-10-31 | Current package version: 0.3.2 (frozen).
 > Install from the canonical Git repository. The PyPI name `coma` belongs to a different project.
 
@@ -47,7 +47,7 @@ Examples:
 ```bat
 python -m coma --help
 python -m coma adapters
-python -m pip install "git+https://github.com/ellmos-ai/coma.git"
+python -m pip install "git+https://github.com/open201miles/coma.git"
 ```
 
 For role starters, provide a user module manifest with a top-level `roles` array and a prompt file for each role. Each role needs `id`, `prompt`, `request`, and a non-empty `providers` list. The prompt path is relative to the manifest and the file must exist. `ellmos-module.v2.json` describes COMA itself and is not a role-starter manifest.
@@ -70,16 +70,16 @@ starters\START.bat reviewer --provider codex --dry-run
 
 The following public repositories have documented, optional COMA integrations:
 
-- [swarm_ai](https://github.com/ellmos-ai/swarm_ai) uses COMA Spawner and adapter APIs for provider-backed workflows.
-- [marblerun](https://github.com/ellmos-ai/marblerun) uses COMA Spawner and adapter APIs.
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) uses COMA Spawner and adapter APIs.
-- [task-master](https://github.com/ellmos-ai/task-master) has an optional COMA integration.
-- [open-ocean](https://github.com/ellmos-ai/open-ocean) checks for optional COMA session support and provides a CLI fallback.
-- [ticket-master](https://github.com/ellmos-ai/ticket-master) uses COMA Starters at build time; it is not a runtime integration.
+- [swarm_ai](https://github.com/open201miles/swarm_ai) uses COMA Spawner and adapter APIs for provider-backed workflows.
+- [marblerun](https://github.com/open201miles/marblerun) uses COMA Spawner and adapter APIs.
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) uses COMA Spawner and adapter APIs.
+- [task-master](https://github.com/open201miles/task-master) has an optional COMA integration.
+- [open-ocean](https://github.com/open201miles/201miles-adaptive-installer) checks for optional COMA session support and provides a CLI fallback.
+- [ticket-master](https://github.com/open201miles/ticket-master) uses COMA Starters at build time; it is not a runtime integration.
 
 ## Related project
 
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) fetches seven repositories from its manifest and reports their declared wiring labels. COMA is a related project, not one of its manifest sources.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) fetches seven repositories from its manifest and reports their declared wiring labels. COMA is a related project, not one of its manifest sources.
 
 ## Tests
 

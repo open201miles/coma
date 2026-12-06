@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSES & LEVEL 1 SBOM NOTICE
-Project: ellmos-ai/coma
+Project: open201miles/coma
 Inventory snapshot: 2026-10-31 (previous snapshots listed in THIRD_PARTY_LICENSES.md)
 Repository License: MIT License (see LICENSE)
 Repository Attribution Notice: NOTICE (see NOTICE)
