@@ -4,7 +4,7 @@
 
 **[English](README.md) | [Deutsch](README_de.md)**
 
-[![Tests](https://github.com/ellmos-ai/coma/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ellmos-ai/coma/actions/workflows/tests.yml)
+[![Tests](https://github.com/open201miles/coma/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/open201miles/coma/actions/workflows/tests.yml)
 [![Tests (Anzahl)](https://img.shields.io/badge/tests-313%20bestanden-brightgreen.svg)](tests/)
 [![Drittanbieter-Lizenzen (Text)](https://img.shields.io/badge/lizenzen--text-Level%201%20SBOM-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Version](https://img.shields.io/badge/version-0.3.2-blue.svg)](pyproject.toml)
@@ -113,7 +113,7 @@ COMA richtet sich an Entwickler, die Anbieter-CLIs integrieren, Teams mit dateib
 <a id="quickstart"></a>
 ## 4. Schnellstart & CLI-Nutzung
 
-Installation aus dem kanonischen Git-Repository: `python -m pip install "git+https://github.com/ellmos-ai/coma.git"`. Das PyPI-Paket namens `coma` ist ein anderes Projekt.
+Installation aus dem kanonischen Git-Repository: `python -m pip install "git+https://github.com/open201miles/coma.git"`. Das PyPI-Paket namens `coma` ist ein anderes Projekt.
 
 ```python
 from coma import JobBoard, JobRunner
@@ -450,27 +450,27 @@ COMA ist integraler Bestandteil der `ellmos-ai`-Architektur und des `open-bricks
 
 | Schicht / Ökosystem | Repository | Zweck |
 |---|---|---|
-| **Agenten-Orchestrierung** | [`ellmos-ai/coma`](https://github.com/ellmos-ai/coma) | Prozess-Lebenszyklus-Spawner & entkoppeltes Job-Board |
+| **Agenten-Orchestrierung** | [`open201miles/coma`](https://github.com/open201miles/coma) | Prozess-Lebenszyklus-Spawner & entkoppeltes Job-Board |
 | **Autonome Datenströme** | [`ellmos-ai/rinnsal`](https://github.com/ellmos-ai/rinnsal) | SQLite-gepufferte autonome Stream-Engine & Relay |
-| **Bedingungsprüfung** | [`ellmos-ai/condition-gates`](https://github.com/ellmos-ai/condition-gates) | Vorbedingungen, Evidenzvalidierung & Laufzeit-Invarianten |
-| **Lock-Governance** | [`ellmos-ai/lock-master`](https://github.com/ellmos-ai/lock-master) | Zentrale Projektsperren & Multi-Tree-Koordination (Roshambo) |
-| **Hook-Management** | [`ellmos-ai/hook-master`](https://github.com/ellmos-ai/hook-master) | Kanonisches Hook-Management & Multi-Agent-Materialisierung |
-| **Richtlinien-Register** | [`ellmos-ai/policy-registry`](https://github.com/ellmos-ai/policy-registry) | Zentrale Governance, Rollendefinitionen & Delegationsregeln |
-| **Quellmanifest** | [`ellmos-ai/agent-ops-stack`](https://github.com/ellmos-ai/agent-ops-stack) | Manifestbasierter Fetcher für sieben Agentenbetriebs-Repositories; meldet deren deklarierte Wiring-Labels. COMA ist ein verwandtes Werkzeug, aber keine Quelle in seinem Manifest. |
-| **Datentransfer** | [`ellmos-ai/sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | Zero-Copy Transaktions-Sync & SQLite-Replikation |
-| **Automationsfluss** | [`ellmos-ai/workflowhooker`](https://github.com/ellmos-ai/workflowhooker) | Ereignistrigger, Pipeline-Hooks & Webhook-Orchestrierung |
-| **Gedächtnissicherung** | [`ellmos-ai/memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Kontexterhalt, episodisches Gedächtnis & Lessons-Learned |
+| **Bedingungsprüfung** | [`open201miles/condition-gates`](https://github.com/open201miles/condition-gates) | Vorbedingungen, Evidenzvalidierung & Laufzeit-Invarianten |
+| **Lock-Governance** | [`open201miles/lock-master`](https://github.com/open201miles/lock-master) | Zentrale Projektsperren & Multi-Tree-Koordination (Roshambo) |
+| **Hook-Management** | [`open201miles/hook-master`](https://github.com/open201miles/hook-master) | Kanonisches Hook-Management & Multi-Agent-Materialisierung |
+| **Richtlinien-Register** | [`open201miles/policy-registry`](https://github.com/open201miles/policy-registry) | Zentrale Governance, Rollendefinitionen & Delegationsregeln |
+| **Quellmanifest** | [`open201miles/agent-ops-stack`](https://github.com/open201miles/agent-ops-stack) | Manifestbasierter Fetcher für sieben Agentenbetriebs-Repositories; meldet deren deklarierte Wiring-Labels. COMA ist ein verwandtes Werkzeug, aber keine Quelle in seinem Manifest. |
+| **Datentransfer** | [`open201miles/sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | Zero-Copy Transaktions-Sync & SQLite-Replikation |
+| **Automationsfluss** | [`open201miles/workflowhooker`](https://github.com/open201miles/workflowhooker) | Ereignistrigger, Pipeline-Hooks & Webhook-Orchestrierung |
+| **Gedächtnissicherung** | [`open201miles/memoryhooker`](https://github.com/open201miles/memoryhooker) | Kontexterhalt, episodisches Gedächtnis & Lessons-Learned |
 | **Agenten-Bootstrap** | [`dev-bricks/safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | Sicherer Start, Umgebungsprüfungen & Preflight-Diagnostik |
 | **Dach-Ökosystem** | [`open-bricks`](https://github.com/open-bricks) | Open-Source-Fundament für lokale Entwicklerwerkzeuge |
 
 Dokumentierte Integrationen in öffentlichen Repositories sind optional oder auf eine bestimmte Integrationsstelle begrenzt; sie begründen keine harte Abhängigkeit:
 
-- [swarm_ai](https://github.com/ellmos-ai/swarm_ai) nutzt COMA Spawner- und Adapter-APIs für anbieterbasierte Workflows.
-- [marblerun](https://github.com/ellmos-ai/marblerun) integriert COMA Spawner und Adapter.
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) integriert COMA Spawner und Adapter.
-- [task-master](https://github.com/ellmos-ai/task-master) besitzt eine optionale COMA-Integration.
-- [open-ocean](https://github.com/ellmos-ai/open-ocean) prüft optionale COMA-Sitzungsunterstützung und bietet einen CLI-Fallback.
-- [ticket-master](https://github.com/ellmos-ai/ticket-master) verwendet COMA Starters zur Build-Zeit; es ist keine Laufzeitintegration.
+- [swarm_ai](https://github.com/open201miles/swarm_ai) nutzt COMA Spawner- und Adapter-APIs für anbieterbasierte Workflows.
+- [marblerun](https://github.com/open201miles/marblerun) integriert COMA Spawner und Adapter.
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) integriert COMA Spawner und Adapter.
+- [task-master](https://github.com/open201miles/task-master) besitzt eine optionale COMA-Integration.
+- [open-ocean](https://github.com/open201miles/201miles-adaptive-installer) prüft optionale COMA-Sitzungsunterstützung und bietet einen CLI-Fallback.
+- [ticket-master](https://github.com/open201miles/ticket-master) verwendet COMA Starters zur Build-Zeit; es ist keine Laufzeitintegration.
 
 ---
 

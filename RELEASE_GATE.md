@@ -73,7 +73,7 @@ Output:     Results: 10 PASS, 0 FAIL, 0 WARN — *** READY FOR PUBLIC RELEASE **
 | **Responsible** | Lukas Geiger (@lukisch) |
 | **Review Date** | 2026-11-09 |
 | **Decision** | UNLOCKED |
-| **Remarks** | Public repository (`ellmos-ai/coma`). Gate record restored from fresh `final_gate_check.py` run on `origin/main` (`28a2248d39c172c3423e6a5f0b98727f38c426b2`) and historical register (`274956d`, 2026-09-12). |
+| **Remarks** | Public repository (`open201miles/coma`). Gate record restored from fresh `final_gate_check.py` run on `origin/main` (`28a2248d39c172c3423e6a5f0b98727f38c426b2`) and historical register (`274956d`, 2026-09-12). |
 
 ---
 

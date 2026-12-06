@@ -90,7 +90,7 @@ def test_manifest_schema_and_boundaries():
     assert boundaries.get("data") == "user-local", "COMA data must be user-local"
 
     source_of_truth = manifest.get("source_of_truth", {})
-    assert source_of_truth.get("repository") == "https://github.com/ellmos-ai/coma"
+    assert source_of_truth.get("repository") == "https://github.com/open201miles/coma"
 
 
 def test_llms_txt_structure():
@@ -527,9 +527,9 @@ def test_bilingual_contributing_guidelines():
 def test_pep621_extended_hygiene_urls():
     """Verify pyproject.toml defines Contributing, Level 1 SBOM, and Plain-Text License URLs."""
     pyproject_content = (REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8")
-    assert 'Contributing = "https://github.com/ellmos-ai/coma/blob/main/CONTRIBUTING.md"' in pyproject_content
-    assert '"Level 1 SBOM" = "https://github.com/ellmos-ai/coma/blob/main/THIRD_PARTY_LICENSES.md"' in pyproject_content
-    assert '"Plain-Text License" = "https://raw.githubusercontent.com/ellmos-ai/coma/main/LICENSE"' in pyproject_content
+    assert 'Contributing = "https://github.com/open201miles/coma/blob/main/CONTRIBUTING.md"' in pyproject_content
+    assert '"Level 1 SBOM" = "https://github.com/open201miles/coma/blob/main/THIRD_PARTY_LICENSES.md"' in pyproject_content
+    assert '"Plain-Text License" = "https://raw.githubusercontent.com/open201miles/coma/main/LICENSE"' in pyproject_content
     assert '".pytest_tmp*"' in pyproject_content
     assert '".tox"' in pyproject_content
     assert '".turbo"' in pyproject_content
