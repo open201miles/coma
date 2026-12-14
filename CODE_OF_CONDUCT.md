@@ -21,9 +21,7 @@ Inakzeptables Verhalten umfasst:
 
 ### Durchsetzung & Kontakt
 
-Fälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können vertraulich gemeldet werden an:
-- **security@ellmos.ai**
-- **support@lukasgeiger.com**
+Fälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können über eine [detailfreie Kontaktanfrage](https://github.com/open201miles/coma/issues/new?title=Conduct%20contact%20request) (Issue ohne Details) gemeldet werden; ein Maintainer vereinbart dann einen vertraulichen Kanal (Best Effort). Niemals Personendaten in ein öffentliches Issue schreiben. Sicherheitslücken folgen [SECURITY.md](SECURITY.md).
 
 Alle Meldungen werden vertraulich geprüft und angemessen untersucht. Das Projektteam verpflichtet sich, die Privatsphäre der Meldenden zu schützen.
 
@@ -50,9 +48,7 @@ Unacceptable behavior includes:
 
 ### Enforcement & Contact
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported confidentially to:
-- **security@ellmos.ai**
-- **support@lukasgeiger.com**
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported via a [detail-free contact request](https://github.com/open201miles/coma/issues/new?title=Conduct%20contact%20request) (issue without details); a maintainer will then arrange a private channel (best effort). Never post personal information in a public issue. Security vulnerabilities follow [SECURITY.md](SECURITY.md).
 
 All reports will be reviewed and investigated promptly and fairly. Project maintainers are obligated to respect the privacy and security of the reporter.
 

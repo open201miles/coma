@@ -357,13 +357,18 @@ def test_notice_attribution_file():
 
 
 def test_security_sla_and_contacts():
-    """Verify 48-hour response SLA, 5-day triage, and security team contacts in SECURITY.md."""
+    """Verify 48-hour response targets, 5-day triage, and a working reporting path in SECURITY.md."""
     sec_content = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "48 hours" in sec_content
     assert "5 business days" in sec_content
-    assert "security@ellmos.ai" in sec_content
-    assert "security@open-bricks.org" in sec_content
-    assert "lukas@open-bricks.org" in sec_content
+    assert "best-effort maintainer targets" in sec_content
+    assert "https://github.com/open201miles/coma/security/advisories/new" in sec_content
+    # PVR is disabled for this repository and the old mailboxes do not deliver (2026-12-14).
+    assert sec_content.count("issues/new?title=Security%20contact%20request") == 1
+    for rel in ("SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "README.md", "README_de.md"):
+        text = (REPO_ROOT / rel).read_text(encoding="utf-8")
+        for domain in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
 
 
 def test_gitignore_canonical_extended_patterns():
@@ -626,14 +631,14 @@ def test_readme_test_count_badge_parity():
 
 
 def test_code_of_conduct_bilingual_and_contacts():
-    """Verify CODE_OF_CONDUCT.md provides bilingual terms and valid security contacts."""
+    """Verify CODE_OF_CONDUCT.md provides bilingual terms and a working, detail-free contact path."""
     coc_path = REPO_ROOT / "CODE_OF_CONDUCT.md"
     assert coc_path.exists(), "CODE_OF_CONDUCT.md missing"
     coc_text = coc_path.read_text(encoding="utf-8")
     assert "## Deutsch" in coc_text
     assert "## English" in coc_text
-    assert "security@ellmos.ai" in coc_text
-    assert "support@lukasgeiger.com" in coc_text
+    assert coc_text.count("issues/new?title=Conduct%20contact%20request") == 2
+    assert "security/advisories/new" not in coc_text
     assert "Contributor Covenant" in coc_text
 
 
