@@ -48,17 +48,14 @@ COMA (`coma`) starts agent command-line tools as subprocesses and coordinates wo
 
 If you discover a security vulnerability or execution hazard within COMA:
 
-1. **Do not open a public issue.**
-2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/open201miles/coma/security/advisories](https://github.com/open201miles/coma/security/advisories).
-3. If GitHub Advisories is unavailable, contact the security team directly:
-   - Primary Security Contact: security@ellmos.ai
-   - Umbrella Security: security@open-bricks.org
-   - Lead Maintainer: lukas@open-bricks.org / support@lukasgeiger.com
-4. Include a minimal reproduction case, details of the adapter/OS environment, and expected vs. actual behavior.
+1. **Do not put vulnerability details into a public issue.**
+2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/open201miles/coma/security/advisories/new](https://github.com/open201miles/coma/security/advisories/new).
+3. **Fallback if the advisory link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/coma/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel. There is currently no monitored security mailbox; please do not report by e-mail.
+4. In the private advisory or channel, include a minimal reproduction case, details of the adapter/OS environment, and expected vs. actual behavior.
 
 ### Maintainer Response Policy
 
-Maintainers commit to the following response targets for reports received through the channels above:
+Maintainers aim for the following response targets for reports received through the channels above. These are best-effort maintainer targets, not a contractual guarantee:
 
 - **Initial Acknowledgment:** Within **48 hours** of receiving your report.
 - **Triage & Status Assessment:** Within **5 business days** with an initial remediation assessment.

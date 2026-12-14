@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security Contact Fallback — 2026-12-14
+- **Undeliverable contact addresses removed:** `SECURITY.md` and `CODE_OF_CONDUCT.md` (DE/EN) no longer name the retired security and maintainer mailboxes, which do not deliver. Private vulnerability reporting is not enabled for this repository, so `SECURITY.md` adds a detail-free "Security contact request" issue as fallback and the code of conduct a "Conduct contact request" issue. There is no monitored security mailbox.
+- **Best-effort response targets:** The 48-hour / 5-business-day times are described as best-effort maintainer targets, not a contractual guarantee. Badges are unchanged.
+- **Tests:** `test_security_sla_and_contacts` and `test_code_of_conduct_bilingual_and_contacts` now require the fallback links and forbid the dead addresses; no new test functions, so the documented test count stays unchanged. Older changelog entries stay historical.
+
 ### Pfad B Marketing & Discoverability — 2026-11-07
 - Synchronized canonical Manifest schema (_schema/ellmos.module.v2.schema.json) and SHA-256 PIN (_schema/PIN.json), keeping contract tests 100% green.
 - Updated bilingual README architecture (README.md and README_de.md) with verified test count badge (313 passing tests measured live via pytest).
