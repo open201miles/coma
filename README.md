@@ -5,14 +5,12 @@
 **[English](README.md) | [Deutsch](README_de.md)**
 
 [![Tests](https://github.com/open201miles/coma/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/open201miles/coma/actions/workflows/tests.yml)
-[![Tests (Count)](https://img.shields.io/badge/tests-313%20passed-brightgreen.svg)](tests/)
 [![Third-Party Licenses (Text)](https://img.shields.io/badge/licenses--text-Level%201%20SBOM-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Version](https://img.shields.io/badge/version-0.3.2-blue.svg)](pyproject.toml)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Runtime dependencies](https://img.shields.io/badge/runtime%20dependencies-none-blue.svg)](pyproject.toml)
 [![Architecture](https://img.shields.io/badge/architecture-local--first-blue.svg)](KONZEPT.md)
 [![Protocol](https://img.shields.io/badge/protocol-file--based-informational.svg)](README.md#5-job-protocol)
-[![Security SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LLM Ready](https://img.shields.io/badge/llms.txt-ready-blueviolet.svg)](llms.txt)
 [![Organization: ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
