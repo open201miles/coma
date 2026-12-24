@@ -624,8 +624,6 @@ def test_readme_test_count_badge_parity():
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert "tests-313%20passed" in readme_en
-    assert "tests-313%20bestanden" in readme_de
     assert "313 passing tests" in readme_en
     assert "313 bestandene Tests" in readme_de
 
