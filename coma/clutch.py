@@ -30,12 +30,13 @@ _EFFORT_FALLBACK_ORDER: tuple[str, ...] = ("high", "medium", "low", "xhigh", "ma
 _AGY_PREFERRED_ORDER: tuple[str, ...] = (
     "gemini-4-carbon",
     "gemini-4-neon",
-    "gemini-4-argon",
-    "gemini-4-hydrogen",
-    "gemini-3.8-flash",
+    "gemini-helium",
     "claude-opus-5-5",
     "claude-sonnet-5-5",
     "gpt-oss-120b",
+    "gemini-4-hydrogen",
+    "gemini-4-argon",
+    "gemini-3.8-flash",
 )
 
 
@@ -142,6 +143,11 @@ def discover_agy_model_efforts(
 
     if not raw_map:
         return {}
+
+    # Gemini Helium supersedes Gemini 4 Hydrogen and retired Argon [U 2026-12-19]
+    if "gemini-helium" in raw_map:
+        raw_map.pop("gemini-4-hydrogen", None)
+        raw_map.pop("gemini-4-argon", None)
 
     ordered: dict[str, tuple[str, ...]] = {}
     for preferred in _AGY_PREFERRED_ORDER:

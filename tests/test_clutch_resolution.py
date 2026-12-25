@@ -200,6 +200,8 @@ def test_discover_agy_models_and_effort_clamping():
         "gemini-4-neon-xhigh\tGemini 4 Neon (XHigh)",
         "gemini-4-carbon-medium\tGemini 4 Carbon (Medium)",
         "gemini-4-carbon-high\tGemini 4 Carbon (High)",
+        "gemini-helium-low\tGemini Helium (Low)",
+        "gemini-helium-high\tGemini Helium (High)",
         "gemini-4-hydrogen-low\tGemini 4 Hydrogen (Low)",
         "gemini-pro-orchestrator\tOrchestrator (Carbon)",
         "gpt-oss-120b-medium\tGPT-OSS 120B (Medium)",
@@ -214,14 +216,15 @@ def test_discover_agy_models_and_effort_clamping():
     assert list(efforts.keys()) == [
         "gemini-4-carbon",
         "gemini-4-neon",
-        "gemini-4-hydrogen",
+        "gemini-helium",
         "gpt-oss-120b",
     ]
+    assert efforts["gemini-helium"] == ("low", "high")
     assert efforts["gpt-oss-120b"] == ("medium",)
     assert clamp_effort("xhigh", efforts["gpt-oss-120b"]) == "medium"
     assert clamp_effort("xhigh", efforts["gemini-4-carbon"]) == "high"
 
-    # Retired agy model is skipped when live_agy_efforts is provided
+    # Retired agy model (incl. superseded Hydrogen) is skipped when live_agy_efforts is provided
     cand, skip = gang_to_candidate(
         "agy-gemini-3.5-flash",
         effort="high",
@@ -229,6 +232,14 @@ def test_discover_agy_models_and_effort_clamping():
     )
     assert cand is None
     assert "lokaler agy-CLI" in skip
+
+    cand_h, skip_h = gang_to_candidate(
+        "agy-gemini-4-hydrogen",
+        effort="high",
+        live_agy_efforts=efforts,
+    )
+    assert cand_h is None
+    assert "lokaler agy-CLI" in skip_h
 
     # Live model gets effort clamped to supported level
     cand, skip = gang_to_candidate(
@@ -240,4 +251,4 @@ def test_discover_agy_models_and_effort_clamping():
     assert cand == Candidate("agy", "gpt-oss-120b", "medium", source="clutch")
 
     choices = provider_model_choices("agy", which=lambda n: f"/bin/{n}", run=run_mock)
-    assert choices == ("gemini-4-carbon", "gemini-4-neon", "gemini-4-hydrogen", "gpt-oss-120b")
+    assert choices == ("gemini-4-carbon", "gemini-4-neon", "gemini-helium", "gpt-oss-120b")
