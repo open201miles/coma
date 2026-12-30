@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Module manifest compatibility
+
+- Synchronize the shared v2 schema and its content pin. The optional `maintenance` field describes proposed checks. It does not activate work or grant permissions.
+- Include the earlier visibility rules and translated descriptions missing from the previous copy.
+
 ### Security Contact Fallback — 2026-12-14
 - **Undeliverable contact addresses removed:** `SECURITY.md` and `CODE_OF_CONDUCT.md` (DE/EN) no longer name the retired security and maintainer mailboxes, which do not deliver. Private vulnerability reporting is not enabled for this repository, so `SECURITY.md` adds a detail-free "Security contact request" issue as fallback and the code of conduct a "Conduct contact request" issue. There is no monitored security mailbox.
 - **Best-effort response targets:** The 48-hour / 5-business-day times are described as best-effort maintainer targets, not a contractual guarantee. Badges are unchanged.
